@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini Omni — видеопромпты"
+  short_description: "Кинематографичные видеопромпты, раскадровки и точечные правки"
+  default_prompt: "Используй $gemini-omni-video-prompts для промпта о гончаре, который одним движением снимает чашку с круга."
